@@ -1,0 +1,54 @@
+# team-flow
+
+A simple team workflow for GitHub and Slack, packaged as a Claude plugin. It is written for
+people who are new to Git: Claude explains each step in plain language and asks before
+anything is sent to the team.
+
+## The idea
+
+- **GitHub holds the files.** Every change is recorded with who made it.
+- **Slack carries the conversation.** GitHub posts pushes, approvals and releases into the project channel.
+- **Two flows.** Anyone on the project saves work to the working copy (`dev`). An approved
+  version is stamped on `main` through a pull request, a version tag and a release page with
+  the file's SHA-256. A stamped version is never edited.
+
+## What you can ask for
+
+| Command | What it does |
+|---|---|
+| `/setup-project` | One-time setup: repository, `dev` and `main`, protections, Slack channel connection |
+| `/start-work` | Claims your task and brings your copy up to date |
+| `/share-work` | Saves your changes and sends them to `dev` so the team sees them |
+| `/catch-up` | Shows what teammates changed, what is waiting for you, and the latest stamped version |
+| `/stamp-version` | Takes `dev` through approval onto `main`, then tags and publishes the release |
+
+You can also ask in your own words, for example "how do I share my work?" or "where is the
+latest version?", and the `team-workflow` skill will answer and point to the right step.
+
+## A normal day
+
+1. `/start-work` in the morning.
+2. Edit your files.
+3. `/share-work` whenever you have something worth saving.
+4. `/catch-up` to see what the others did.
+5. `/stamp-version` when the team agrees the working copy is ready to become a version.
+
+## Requirements
+
+- Git installed, and a clone of the project repository.
+- A GitHub account with access to the repository. The `gh` command-line tool is optional;
+  without it Claude gives the clicks on github.com.
+- The GitHub app added to your Slack workspace, for the automatic channel posts.
+
+## Install
+
+Claude Cowork: open the `team-flow.plugin` file and accept it.
+
+Claude Code: clone this repository and start Claude with `claude --plugin-dir path/to/team-flow`.
+
+## Contents
+
+- `skills/` : the six skills listed above.
+- `skills/team-workflow/references/protocol.md` : the full protocol.
+- `skills/team-workflow/references/glossary.md` : plain-language meaning of each term.
+- `docs/Team_Working_Protocol_GitHub_Slack.docx` : the protocol as a two-page Word file to share or print.
