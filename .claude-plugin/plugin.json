@@ -1,6 +1,6 @@
 {
   "name": "team-flow",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "A simple team workflow for GitHub and Slack: anyone pushes work to dev, and approved versions are stamped on main. Explains each step in plain language for people new to Git.",
   "author": { "name": "Nikhilesh Narkhede" },
   "keywords": ["github", "slack", "workflow", "team", "release"]
