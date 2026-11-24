@@ -8,7 +8,7 @@ description: >
   plain language and points to the right action: /setup-project, /start-work, /share-work,
   /catch-up or /stamp-version.
 metadata:
-  version: "0.1.0"
+  version: "0.2.0"
 ---
 
 # Team workflow: GitHub and Slack
@@ -40,9 +40,11 @@ When the request matches one of these, follow that skill. Otherwise answer from 
 
 - Never push directly to `main`, never force-push, and never move or delete a version tag.
 - Never approve or merge a person's own pull request on their behalf.
-- Before any step that changes something outside the person's computer (push, pull request,
-  tag, release, Slack post), say in one sentence what will happen and who will see it, then
-  ask for a yes.
+- Work on `dev` needs no permission. Pushing to `dev`, commenting, assigning issues and
+  posting in the project's own channel go ahead as soon as the person asks for them.
+- Ask for a yes only for steps that reach `main` or go beyond the project: merging a pull
+  request, creating a tag or release, or posting outside the project channel. Say in one
+  sentence what will happen and who will see it.
 - Post links in Slack, never working files.
 - If a decision was made in Slack, add one line recording it on the issue, pull request or release.
 - Large or fixed files (zips, datasets) go on a release page with their SHA-256. Do not commit them.
@@ -54,8 +56,8 @@ When the request matches one of these, follow that skill. Otherwise answer from 
 - One step at a time. After each command, say what it did in one plain sentence.
 - Prefer the `gh` command-line tool when it is installed and signed in; otherwise give the
   exact clicks on github.com.
-- If a Slack connector is available, offer to draft the channel message; otherwise give the
-  text to paste. Never post without a yes.
+- If a Slack connector is available, post in the project channel directly; otherwise give the
+  text to paste.
 
 ## References
 
