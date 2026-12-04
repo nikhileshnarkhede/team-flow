@@ -1,0 +1,10 @@
+# Claude Code local files (never commit)
+.claude/
+CLAUDE.md
+CLAUDE.local.md
+
+# Secrets
+.env
+.env.*
+*.pem
+*.key
