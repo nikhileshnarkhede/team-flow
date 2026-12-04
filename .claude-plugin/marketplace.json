@@ -1,0 +1,17 @@
+{
+  "name": "team-flow",
+  "description": "Team Flow: a plain-language GitHub and Slack team workflow plugin.",
+  "owner": {
+    "name": "Nikhilesh Narkhede",
+    "url": "https://github.com/nikhileshnarkhede"
+  },
+  "plugins": [
+    {
+      "name": "team-flow",
+      "source": "./",
+      "description": "A simple team workflow for GitHub and Slack: anyone pushes work to dev, and approved versions are stamped on main.",
+      "category": "productivity",
+      "tags": ["github", "slack", "workflow", "team", "release"]
+    }
+  ]
+}

@@ -42,9 +42,27 @@ latest version?", and the `team-workflow` skill will answer and point to the rig
 
 ## Install
 
-Claude Cowork: open the `team-flow.plugin` file and accept it.
+In Claude Code, add this repository as a marketplace and install the plugin:
 
-Claude Code: clone this repository and start Claude with `claude --plugin-dir path/to/team-flow`.
+```
+/plugin marketplace add nikhileshnarkhede/team-flow
+/plugin install team-flow@team-flow
+```
+
+Or from a terminal:
+
+```
+claude plugin marketplace add nikhileshnarkhede/team-flow
+claude plugin install team-flow@team-flow
+```
+
+After installing, the commands are available as `/team-flow:setup-project`,
+`/team-flow:start-work` and so on. The short names in the table above also work when no
+other plugin uses them.
+
+To try it from a local clone without installing: `claude --plugin-dir path/to/team-flow`.
+
+To update later: `claude plugin update team-flow@team-flow`.
 
 ## Contents
 
@@ -52,3 +70,8 @@ Claude Code: clone this repository and start Claude with `claude --plugin-dir pa
 - `skills/team-workflow/references/protocol.md` : the full protocol.
 - `skills/team-workflow/references/glossary.md` : plain-language meaning of each term.
 - `docs/Team_Working_Protocol_GitHub_Slack.docx` : the protocol as a two-page Word file to share or print.
+- `.claude-plugin/plugin.json` and `.claude-plugin/marketplace.json` : the plugin and marketplace manifests.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
