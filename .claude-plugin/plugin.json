@@ -10,5 +10,6 @@
   "homepage": "https://github.com/nikhileshnarkhede/team-flow",
   "repository": "https://github.com/nikhileshnarkhede/team-flow",
   "license": "MIT",
+  "privacyPolicyUrl": "https://github.com/nikhileshnarkhede/team-flow/blob/main/PRIVACY.md",
   "keywords": ["github", "slack", "workflow", "team", "release", "git", "collaboration"]
 }

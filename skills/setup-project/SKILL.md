@@ -24,23 +24,22 @@ unclear answer: ask again for that item only.
 2. **One-line description**: what the project is for. Used as the repo description, the channel
    purpose and the first line of the README.
 3. **New or existing repository**: if existing, its `owner/name`.
-   Default: new, owner `Choirpower`, private.
+   Default: new and private. Ask which GitHub account or organization owns it (`OWNER`);
+   there is no default owner.
 4. **Members**: for each person their name, GitHub username and Slack account (email).
-   Default: everyone in the Slack workspace with an `@choirpower.com` email. Anyone else is
-   added only when the person names them.
+   No default: add only the people the person names.
 5. **Approvers** (approve pull requests into `main` and create version tags).
-   Default: Diane Zuckerman, CEO (GitHub `dzuckerman01`, Slack `diane@choirpower.com`) and
-   Steve, CTO (GitHub `CP-Steve`, Slack `Steve@choirpower.com`).
+   No default: ask who approves. Each approver must also be a member.
 6. **Who works on `dev`**. Default: every member, pushing freely with no approval.
 7. **Starting content**: anything to put in the first commit besides the README and docs.
    Default: none.
 
 Then check each person yourself before confirming:
-- Slack: find the account by email (`slack_search_users`). If a person has two accounts, use
-  the `@choirpower.com` one.
+- Slack: find the account by email (`slack_search_users`). If a person has two accounts, ask
+  which one to use.
 - GitHub: confirm the username exists; for an existing repo, check access with
-  `list_repository_collaborators`. GitHub usernames rarely match real names (Steve is
-  `CP-Steve`): never infer one, ask.
+  `list_repository_collaborators`. GitHub usernames rarely match real names: never
+  infer one, ask.
 
 Show everything back as one table (person, role, GitHub, Slack) plus the name, description and
 repo, and ask "Is this right?". That one answer is the go-ahead for every step below: do not
@@ -48,7 +47,7 @@ ask for permission again step by step.
 
 ## Step 2. Set it up (in this order)
 
-1. **Repository.** New: create `Choirpower/NAME`, private, with the description. Existing:
+1. **Repository.** New: create `OWNER/NAME`, private, with the description. Existing:
    leave its contents alone.
 2. **Docs.** Write `TEAM.md` (roles table with GitHub and Slack for each person),
    `CONTRIBUTING.md` (the protocol in plain words, see `team-workflow`),
@@ -76,7 +75,7 @@ ask for permission again step by step.
    `CONTRIBUTING.md`, `TEAM.md` and the repo.
 5. **Connect GitHub to the channel.** Only the person can do this. In the channel:
    `/invite @GitHub`, then
-   `/github subscribe Choirpower/NAME commits:* issues pulls reviews releases`.
+   `/github subscribe OWNER/NAME commits:* issues pulls reviews releases`.
    Afterwards check that the GitHub app is a channel member and that its "Subscribed"
    confirmation is in the channel.
 6. **Confirm.** One table: what was set up and how it was checked, then what the person still

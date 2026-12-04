@@ -1,8 +1,10 @@
 # git-team-workflow
 
 A simple team workflow for GitHub and Slack, packaged as a Claude plugin. It is written for
-people who are new to Git: Claude explains each step in plain language and asks before
-anything is sent to the team.
+people who are new to Git: Claude explains each step in plain language. Saving work to `dev`,
+commenting on issues and posting in the project's own Slack channel happen as soon as you ask
+for them. Claude asks for a yes before anything reaches `main`, creates a tag or release, or
+posts outside the project channel.
 
 ## The idea
 
@@ -70,7 +72,16 @@ To update later: `claude plugin update git-team-workflow@git-team-workflow`.
 - `skills/team-workflow/references/protocol.md` : the full protocol.
 - `skills/team-workflow/references/glossary.md` : plain-language meaning of each term.
 - `docs/Team_Working_Protocol_GitHub_Slack.md` : the protocol as a short document to share or print.
+- `PRIVACY.md` : what data the plugin reads, writes and sends.
 - `.claude-plugin/plugin.json` and `.claude-plugin/marketplace.json` : the plugin and marketplace manifests.
+
+## Privacy and data
+
+The plugin has no server of its own and collects nothing for its author. It works through
+your own Git, GitHub (the `gh` tool or your GitHub connector) and Slack connector, and only on
+the repository and channel you choose. `/setup-project` reads the names, GitHub usernames and
+Slack emails of the people you list, and writes them to `TEAM.md` in your repository. See
+[PRIVACY.md](PRIVACY.md).
 
 ## License
 
