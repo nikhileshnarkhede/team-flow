@@ -1,4 +1,4 @@
-# team-flow
+# git-team-workflow
 
 A simple team workflow for GitHub and Slack, packaged as a Claude plugin. It is written for
 people who are new to Git: Claude explains each step in plain language and asks before
@@ -46,30 +46,30 @@ In Claude Code, add this repository as a marketplace and install the plugin:
 
 ```
 /plugin marketplace add nikhileshnarkhede/team-flow
-/plugin install team-flow@team-flow
+/plugin install git-team-workflow@git-team-workflow
 ```
 
 Or from a terminal:
 
 ```
 claude plugin marketplace add nikhileshnarkhede/team-flow
-claude plugin install team-flow@team-flow
+claude plugin install git-team-workflow@git-team-workflow
 ```
 
-After installing, the commands are available as `/team-flow:setup-project`,
-`/team-flow:start-work` and so on. The short names in the table above also work when no
+After installing, the commands are available as `/git-team-workflow:setup-project`,
+`/git-team-workflow:start-work` and so on. The short names in the table above also work when no
 other plugin uses them.
 
 To try it from a local clone without installing: `claude --plugin-dir path/to/team-flow`.
 
-To update later: `claude plugin update team-flow@team-flow`.
+To update later: `claude plugin update git-team-workflow@git-team-workflow`.
 
 ## Contents
 
 - `skills/` : the six skills listed above.
 - `skills/team-workflow/references/protocol.md` : the full protocol.
 - `skills/team-workflow/references/glossary.md` : plain-language meaning of each term.
-- `docs/Team_Working_Protocol_GitHub_Slack.docx` : the protocol as a two-page Word file to share or print.
+- `docs/Team_Working_Protocol_GitHub_Slack.md` : the protocol as a short document to share or print.
 - `.claude-plugin/plugin.json` and `.claude-plugin/marketplace.json` : the plugin and marketplace manifests.
 
 ## License
