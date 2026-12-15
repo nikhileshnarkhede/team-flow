@@ -17,7 +17,7 @@ is approved and never edited again.
 ## Setup, once per project
 
 1. **Repository and channel.** One GitHub repository and one Slack channel per project, with matching names (`project-a` and `#project-a`).
-2. **Connect them.** In the channel, run `/github subscribe your-org/project-a commits:* issues pulls reviews releases`. Pushes, pull requests, approvals and releases then post automatically.
+2. **Connect them.** In the channel, add the GitHub app and subscribe the channel to the repository's commits on every branch, issues, pull requests, reviews and releases. Pushes, pull requests, approvals and releases then post automatically.
 3. **Protect `main`.** Require a pull request with one approval, and block direct pushes.
 4. **Leave `dev` open.** No approval needed. Block force-pushes so nobody can erase another person's commits.
 5. **Protect version tags.** Add a tag rule for `v*` so only the approver can create or move them.

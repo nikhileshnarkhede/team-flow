@@ -14,13 +14,15 @@ metadata:
 
 Argument, if given: a time span such as "since Monday". Default: since the person's last pull.
 
-1. **Fetch, do not merge.** Run `git fetch --all --tags`. This only looks; it changes no files.
-2. **Working copy.** List what is new on `dev` since the person's copy
-   (`git log --oneline HEAD..origin/dev`), grouped by person, in plain words: who changed what.
+1. **Fetch, do not merge.** Fetch every branch and tag from GitHub without merging. This only
+   looks; it changes no files.
+2. **Working copy.** List the commits on GitHub's `dev` that the person's copy does not have
+   yet, grouped by person, in plain words: who changed what.
 3. **Stamped versions.** Report the latest version tag on `main` and its release page, and
    whether a newer one appeared since last time.
-4. **Waiting on the person.** With `gh`, list pull requests that request their review and
-   issues assigned to them. Without `gh`, give the two github.com links to check.
+4. **Waiting on the person.** Through GitHub (its command-line tool or a GitHub connector),
+   list pull requests that request their review and issues assigned to them. Without either,
+   give the two github.com links to check.
 5. **Their own unshared work.** Mention any local changes or unpushed commits.
 6. **Offer the next step**, one only: pull the new changes now, review the waiting request,
    or carry on. Pull only after a yes, and never over unsaved changes.

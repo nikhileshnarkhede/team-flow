@@ -37,34 +37,17 @@ latest version?", and the `team-workflow` skill will answer and point to the rig
 
 ## Requirements
 
-- Git installed, and a clone of the project repository.
-- A GitHub account with access to the repository. The `gh` command-line tool is optional;
+- Git on your computer, and a clone of the project repository.
+- A GitHub account with access to the repository. GitHub's command-line tool is optional;
   without it Claude gives the clicks on github.com.
 - The GitHub app added to your Slack workspace, for the automatic channel posts.
 
-## Install
+## Getting it
 
-In Claude Code, add this repository as a marketplace and install the plugin:
-
-```
-/plugin marketplace add nikhileshnarkhede/team-flow
-/plugin install git-team-workflow@git-team-workflow
-```
-
-Or from a terminal:
-
-```
-claude plugin marketplace add nikhileshnarkhede/team-flow
-claude plugin install git-team-workflow@git-team-workflow
-```
-
-After installing, the commands are available as `/git-team-workflow:setup-project`,
-`/git-team-workflow:start-work` and so on. The short names in the table above also work when no
-other plugin uses them.
-
-To try it from a local clone without installing: `claude --plugin-dir path/to/team-flow`.
-
-To update later: `claude plugin update git-team-workflow@git-team-workflow`.
+Add Git Team Workflow from the Claude plugin directory. Its commands then appear under the
+plugin's name, for example `/git-team-workflow:setup-project` and
+`/git-team-workflow:start-work`. The short names in the table above also work when no other
+plugin uses them.
 
 ## Contents
 
@@ -73,12 +56,11 @@ To update later: `claude plugin update git-team-workflow@git-team-workflow`.
 - `skills/team-workflow/references/glossary.md` : plain-language meaning of each term.
 - `docs/Team_Working_Protocol_GitHub_Slack.md` : the protocol as a short document to share or print.
 - `PRIVACY.md` : what data the plugin reads, writes and sends.
-- `.claude-plugin/plugin.json` and `.claude-plugin/marketplace.json` : the plugin and marketplace manifests.
 
 ## Privacy and data
 
 The plugin has no server of its own and collects nothing for its author. It works through
-your own Git, GitHub (the `gh` tool or your GitHub connector) and Slack connector, and only on
+your own Git, GitHub (GitHub's command-line tool or your GitHub connector) and Slack connector, and only on
 the repository and channel you choose. `/setup-project` reads the names, GitHub usernames and
 Slack emails of the people you list, and writes them to `TEAM.md` in your repository. See
 [PRIVACY.md](PRIVACY.md).

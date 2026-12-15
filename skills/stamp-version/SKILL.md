@@ -36,7 +36,7 @@ confirm each step that others will see.
 7. **Merge** into `main` after a yes.
 8. **Tag** the merged commit with the version and push the tag.
 9. **Build the release file** if the project ships one (for example a zip of the tagged
-   files), and compute its SHA-256 (`shasum -a 256 FILE` or `sha256sum FILE`).
+   files), and compute its SHA-256.
 10. **Publish the GitHub Release** from the tag after a yes: release note, attached file, and
     the SHA-256 written in the text. The hash lives on the release page, since a file cannot
     hold its own hash.

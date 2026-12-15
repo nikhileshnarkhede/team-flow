@@ -16,9 +16,9 @@ Argument, if given: a short description of what changed.
 Work on `dev` needs no permission: asking to share is the go-ahead. Do not stop to ask for a
 yes before committing or pushing to `dev`.
 
-1. **Show what changed.** Run `git status` and summarise in plain words: which files are new,
+1. **Show what changed.** Check the working copy's status and summarise in plain words: which files are new,
    changed or removed. If nothing changed, say so and stop.
-2. **Leave out things that should not be shared.** Passwords, keys, `.env` files, and large or
+2. **Leave out things that should not be shared.** Passwords, keys, secret environment files, and large or
    fixed files (zips, datasets) stay out of the commit; say which were left out and why. Large
    or fixed files belong on a release page.
 3. **Check the branch.** Work goes to `dev` (or a side branch made from it). If the current
@@ -28,7 +28,8 @@ yes before committing or pushing to `dev`.
    offer to fix it. Broken work on `dev` blocks the whole team.
 5. **Write the commit message** from the changes and the person's description: one line saying
    what changed and why, since the Slack channel will show it. Commit.
-6. **Get teammates' changes first.** `git pull --rebase` on the same branch. If there is a
+6. **Get teammates' changes first.** Pull the same branch, putting the person's new commits on top
+   of the teammates' ones (a rebase). If there is a
    conflict, stop and explain it: show both versions, ask which to keep, and never drop a
    teammate's lines without a yes.
 7. **Push to `dev`.** Never force-push, never push to `main`.

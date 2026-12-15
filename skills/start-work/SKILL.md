@@ -13,17 +13,17 @@ metadata:
 
 Argument, if given: a short description of the task or an issue number.
 
-1. **Find the repository.** Confirm the current folder is the project's clone
-   (`git rev-parse --show-toplevel`, `git remote -v`). If there is no clone, explain what a
+1. **Find the repository.** Confirm the current folder is the project's clone and that it
+   points at the project's GitHub repository. If there is no clone, explain what a
    clone is and make one.
-2. **Look before touching.** Run `git status`. If there are unsaved changes, say so in plain
+2. **Look before touching.** Check the working copy's status. If there are unsaved changes, say so in plain
    words and ask whether to keep working on them or share them first with `/share-work`.
    Never discard them.
-3. **Get the latest working copy.** Switch to `dev` and pull (`git switch dev`, `git pull`).
-   Say how many new changes came in and from whom (`git log --oneline` for the new range).
+3. **Get the latest working copy.** Switch to `dev` and pull. Say how many new changes came
+   in and from whom.
 4. **Claim the task.** Find or open the GitHub issue for it and assign the person; no need to
    ask first. Slack will show it, so the team knows who is on what.
-5. **Large or risky work only:** make a short side branch from `dev`
-   (`git switch -c name/topic`). Otherwise stay on `dev`.
+5. **Large or risky work only:** make a short side branch from `dev`, named after the person
+   and the topic. Otherwise stay on `dev`.
 6. **Finish** with one line: where they are, what is claimed, and that `/share-work` is the
    next step when they have something to save.

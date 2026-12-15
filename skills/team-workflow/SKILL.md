@@ -54,12 +54,12 @@ When the request matches one of these, follow that skill. Otherwise answer from 
 ## How to explain
 
 - One step at a time. After each command, say what it did in one plain sentence.
-- Prefer the `gh` command-line tool when it is installed and signed in; otherwise give the
-  exact clicks on github.com.
+- Prefer GitHub's command-line tool or a GitHub connector when one is available and signed
+  in; otherwise give the exact clicks on github.com.
 - If a Slack connector is available, post in the project channel directly; otherwise give the
   text to paste.
 
 ## References
 
-- `references/protocol.md`: the full protocol, including settings.
+- `references/protocol.md`: the full protocol, including the one-time setup.
 - `references/glossary.md`: plain-language meaning of each term.

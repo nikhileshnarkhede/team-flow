@@ -35,10 +35,10 @@ unclear answer: ask again for that item only.
    Default: none.
 
 Then check each person yourself before confirming:
-- Slack: find the account by email (`slack_search_users`). If a person has two accounts, ask
+- Slack: find the account by email with the Slack connector's user search. If a person has two accounts, ask
   which one to use.
-- GitHub: confirm the username exists; for an existing repo, check access with
-  `list_repository_collaborators`. GitHub usernames rarely match real names: never
+- GitHub: confirm the username exists; for an existing repo, check access in the
+  repository's collaborator list. GitHub usernames rarely match real names: never
   infer one, ask.
 
 Show everything back as one table (person, role, GitHub, Slack) plus the name, description and
@@ -71,11 +71,11 @@ ask for permission again step by step.
    approve it in their browser; never authenticate for them.
 4. **Slack channel.** Create `#NAME` as a private channel and invite every member in the same
    call: the Slack connector cannot add people to a channel that already exists (after that,
-   use `/invite @name` in Slack). Post an intro: the four-line protocol and links to
+   people are invited from Slack itself). Post an intro: the four-line protocol and links to
    `CONTRIBUTING.md`, `TEAM.md` and the repo.
-5. **Connect GitHub to the channel.** Only the person can do this. In the channel:
-   `/invite @GitHub`, then
-   `/github subscribe OWNER/NAME commits:* issues pulls reviews releases`.
+5. **Connect GitHub to the channel.** Only the person can do this. In the channel, invite the
+   GitHub app, then subscribe the channel to `OWNER/NAME` for commits on every branch,
+   issues, pulls, reviews and releases. Give them the exact text to type.
    Afterwards check that the GitHub app is a channel member and that its "Subscribed"
    confirmation is in the channel.
 6. **Confirm.** One table: what was set up and how it was checked, then what the person still
