@@ -18,7 +18,7 @@ posts outside the project channel.
 
 | Command | What it does |
 |---|---|
-| `/setup-project` | One-time setup: repository, `dev` and `main`, protections, Slack channel connection |
+| `/setup-project` | Once per project: creates the repository, `dev` and `main`, their protections and the Slack channel |
 | `/start-work` | Claims your task and brings your copy up to date |
 | `/share-work` | Saves your changes and sends them to `dev` so the team sees them |
 | `/catch-up` | Shows what teammates changed, what is waiting for you, and the latest stamped version |
@@ -35,19 +35,10 @@ latest version?", and the `team-workflow` skill will answer and point to the rig
 4. `/catch-up` to see what the others did.
 5. `/stamp-version` when the team agrees the working copy is ready to become a version.
 
-## Requirements
+## What the team uses
 
-- Git on your computer, and a clone of the project repository.
-- A GitHub account with access to the repository. GitHub's command-line tool is optional;
-  without it Claude gives the clicks on github.com.
-- The GitHub app added to your Slack workspace, for the automatic channel posts.
-
-## Getting it
-
-Add Git Team Workflow from the Claude plugin directory. Its commands then appear under the
-plugin's name, for example `/git-team-workflow:setup-project` and
-`/git-team-workflow:start-work`. The short names in the table above also work when no other
-plugin uses them.
+- A GitHub repository for the project, and a GitHub account for each member.
+- A Slack workspace where the GitHub app posts into the project channel.
 
 ## Contents
 
@@ -60,7 +51,7 @@ plugin uses them.
 ## Privacy and data
 
 The plugin has no server of its own and collects nothing for its author. It works through
-your own Git, GitHub (GitHub's command-line tool or your GitHub connector) and Slack connector, and only on
+your own GitHub and Slack accounts, and only on
 the repository and channel you choose. `/setup-project` reads the names, GitHub usernames and
 Slack emails of the people you list, and writes them to `TEAM.md` in your repository. See
 [PRIVACY.md](PRIVACY.md).
