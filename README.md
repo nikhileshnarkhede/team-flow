@@ -6,9 +6,6 @@ commenting on issues and posting in the project's own Slack channel happen as so
 for them. Claude asks for a yes before anything reaches `main`, creates a tag or release, or
 posts outside the project channel.
 
-Listed in the Claude plugin directory as
-[Git Team Workflow](https://claude.ai/plugins/id/06f03a16-ed1e-4a60-a32f-f03d5fb0af13%40anthropic-plugin-directory).
-
 ## The idea
 
 - **GitHub holds the files.** Every change is recorded with who made it.
